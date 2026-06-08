@@ -1,0 +1,52 @@
+export const site = {
+  name: "Wonder Wood Lab",
+  tagline: "Tavoli artigianali in legno e resina",
+  phone: "+39 333 805 4815",
+  phoneHref: "tel:+393338054815",
+  whatsapp: "https://wa.me/393338054815",
+  email: "fabio230169@gmail.com",
+  address: "C.so della Repubblica 412, 04012 Cisterna di Latina (LT)",
+  vat: "03191200595",
+  founder: "Fabio Martella",
+  social: {
+    instagram: "https://www.instagram.com/wonderwoodlab/",
+    facebook: "https://www.facebook.com/people/Wonder-Wood-Lab/61586193672422/",
+  },
+  nav: [
+    { href: "/", label: "Home" },
+    { href: "/chi-siamo", label: "Studio" },
+    { href: "/servizi", label: "Servizi" },
+    { href: "/galleria", label: "Galleria" },
+    { href: "/contatti", label: "Contatti" },
+  ],
+  gallery: [
+    {
+      src: "/images/tavolo-1.jpg",
+      width: 1170,
+      height: 1460,
+      title: "Linea Fiume",
+      description: "Tavolo da pranzo con vena centrale di resina blu profondo",
+    },
+    {
+      src: "/images/tavolo-2.jpg",
+      width: 794,
+      height: 1123,
+      title: "Linea Onda",
+      description: "Bordi vivi e finitura naturale, resina trasparente",
+    },
+    {
+      src: "/images/tavolo-3.jpg",
+      width: 794,
+      height: 1123,
+      title: "Linea Bosco",
+      description: "Legno massello con inserti minerali in resina ambra",
+    },
+    {
+      src: "/images/tavolo-4.jpg",
+      width: 900,
+      height: 1600,
+      title: "Linea Notte",
+      description: "Resina nera satinata su rovere antico",
+    },
+  ],
+} as const;
